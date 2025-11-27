@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "155047227212",
+    "project_id": "flutter-app-cdfea",
+    "storage_bucket": "flutter-app-cdfea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:155047227212:android:40a432532195c141ff29e9",
+        "android_client_info": {
+          "package_name": "com.example.form_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhtFlBJEm0cc2IdYey7Y282Ar9W9Z9mSk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:155047227212:android:bb2459e613395939ff29e9",
+        "android_client_info": {
+          "package_name": "com.example.my_web_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhtFlBJEm0cc2IdYey7Y282Ar9W9Z9mSk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
